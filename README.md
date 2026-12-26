@@ -2,9 +2,9 @@
 
 <!-- board:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board.svg?v=hudjw">
-  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg?v=hudjw">
-  <img alt="Dot matrix departure board for Norwich (NRW): " src="assets/board-light.svg?v=hudjw" width="912">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board.svg?v=hudqn">
+  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg?v=hudqn">
+  <img alt="Dot matrix departure board for Norwich (NRW): " src="assets/board-light.svg?v=hudqn" width="912">
 </picture>
 
 <details>
@@ -18,7 +18,7 @@
 
 Please mind the gap between the documentation and the implementation.
 
-<sub>Live departures from Darwin, via the Rail Data Marketplace, read at 23:56 UTC.</sub>
+<sub>Live departures from Darwin, via the Rail Data Marketplace, read at 03:59 UTC.</sub>
 
 </details>
 <!-- board:end -->
