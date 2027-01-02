@@ -2,9 +2,9 @@
 
 <!-- board:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/board.svg?v=hulfv">
-  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg?v=hulfv">
-  <img alt="Dot matrix departure board for Norwich (NRW): " src="assets/board-light.svg?v=hulfv" width="912">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board.svg?v=hulrp">
+  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg?v=hulrp">
+  <img alt="Dot matrix departure board for Norwich (NRW): 09:27 to Stansted Airport, on time; 09:30 to Shenfield, on time; 09:33 to Great Yarmouth, on time" src="assets/board-light.svg?v=hulrp" width="912">
 </picture>
 
 <details>
@@ -12,13 +12,15 @@
 
 | Plat | Departs | Destination | Expected |
 | --- | --- | --- | --- |
+| 3 | 09:27 | Stansted Airport | On time |
+| 1 | 09:30 | Shenfield | On time |
+| 6 | 09:33 | Great Yarmouth | On time |
 
-
-
+Later: 09:38 Sheringham, 09:51 Liverpool Lime Street, 09:54 Lowestoft
 
 Please mind the gap between the documentation and the implementation.
 
-<sub>Live departures from Darwin, via the Rail Data Marketplace, read at 02:19 UTC.</sub>
+<sub>Live departures from Darwin, via the Rail Data Marketplace, read at 09:25 UTC.</sub>
 
 </details>
 <!-- board:end -->
